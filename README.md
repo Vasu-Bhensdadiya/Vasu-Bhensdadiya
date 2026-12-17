@@ -1,57 +1,53 @@
-<meta name="keywords" content="Vasu Bhensdadiya, Vasu, Frontend Developer">
+<a href="https://vasu-bhensdadiya.vercel.app">
+  <img src="assets/banner.jpg" alt="Vasu Bhensdadiya: one developer for phones, laptops and TVs" width="100%">
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+👋+I'm+Vasu+Bhensdadiya;Frontend+Developer;React+%7C+Next.js+%7C+Firebase+%7C+MERN+Stack&center=true&width=500&height=45&color=58A6FF&size=20">
-</p>
+## Hi, I'm Vasu
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
-</p>
+I'm a frontend developer. I build mobile, web and TV apps that look sharp, feel fast and are easy to use.
 
-<h3 align="center">🚀 Crafting performant and accessible web experiences</h3>
+**[Portfolio](https://vasu-bhensdadiya.vercel.app)** &nbsp;|&nbsp; **[Resume](https://vasu-bhensdadiya.vercel.app/resume)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/vasu-bhensdadiya/)** &nbsp;|&nbsp; **[Email](mailto:vasubhensdadia1@gmail.com)**
 
----
+### Selected work
 
-- 🔭 I’m currently working on: **MERN Stack**
-- 🌱 Learning: **Cloud Technologies, Vibe Coding & Modern Frameworks**
-- 💬 Ask me about: **React.js, Next.js, React Native, TypeScript, Firebase**
-- 📫 Reach me: **vasubhensdadia1@gmail.com**
-- 📄 [Check out my resume](https://drive.google.com/file/d/15ZFinQyFNP4tKcmgBa8cvmsVl055OyII/view?usp=sharing)
-- ⚡ Fun fact: **I debug for fun... and sometimes for hours 😄**
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app"><img src="assets/nestbid-app.jpg" alt="Nestbid, a home loan app on two phones"></a>
+      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app">Nestbid</a></b>
+      <br>A home loan app where lenders make the offers. Lead contributor, iPhone and Android.
+      <br><sub>React Native, Expo, TypeScript</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv"><img src="assets/touchline.jpg" alt="Touchline, a live sports app on a TV"></a>
+      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv">Touchline</a></b>
+      <br>Live sport on Roku, Fire TV, Apple TV and Android TV. Wrote nearly all of it.
+      <br><sub>React Native, Roku SceneGraph, HLS video</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://vasu-bhensdadiya.vercel.app/work/statside"><img src="assets/statside.jpg" alt="Statside, live sports stats on a laptop"></a>
+      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/statside">Statside</a></b>
+      <br>Live sports stats for dozens of team websites. Wrote nearly all of the new version.
+      <br><sub>React, TypeScript, Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
 
----
+[See all 13 client projects](https://vasu-bhensdadiya.vercel.app/work). Client names are changed and screens are redrawn to keep their work private. Most of my client code lives in private repositories, so you won't find it here.
 
-### 🌐 Connect with Me:
-<p align="center">
-  <a href="https://linkedin.com/in/vasu-bhensdadia-4b7b15220" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" />
-  </a>
-  <a href="mailto:vasubhensdadia1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?logo=gmail&style=for-the-badge" />
-  </a>
-</p>
+### What I work with
 
----
+**Mobile and TV:** React Native, Expo, Roku SceneGraph, Fire TV, Apple TV, Android TV  
+**Web:** TypeScript, React, Next.js, Vite, Tailwind CSS, MUI  
+**Data and tools:** Zustand, Redux Toolkit, Firebase, Supabase, Node.js, Socket.IO, Playwright
 
-### 🧰 Languages & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,next,redux,js,ts,nodejs,express,mongodb,firebase,git,github,docker,figma,postman,html,css,sass,tailwind,aws,bash,linux,python,java" />
-</p>
+### In my own time
 
----
+- **Hisaab**: splits bills with friends and keeps every record on your own phone. Expo, React Native, SQLite.
+- **Pulse Dash**: an arcade game about jumping between orbits. Phaser, React, TypeScript.
+- **Spendbook**: turns Google Pay history and a bank statement into a clear picture of spending. Next.js, SQLite.
+- **This portfolio**: Next.js, React Three Fiber and Blender renders.
 
-### 📈 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vasu-Bhensdadiya&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vasu-Bhensdadiya&layout=compact&theme=tokyonight" height="180"/>
-</p>
+### Let's talk
 
-
----
-
-### 🧠 Quote of the Day
-> *"Code is like humor. When you have to explain it, it’s bad." – Cory House*
-
----
-
- 
+Have an app in mind, or a role on your team? [Start a project](https://vasu-bhensdadiya.vercel.app/#contact) or write to [vasubhensdadia1@gmail.com](mailto:vasubhensdadia1@gmail.com).
