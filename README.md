@@ -2,7 +2,7 @@
 
 <a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/header.svg" alt="Vasu Bhensdadiya. One developer for phones, laptops and TVs. Frontend developer working in React Native, React and Next.js. Open to new projects." width="100%"></a>
 
-<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/btn-site.svg" alt="Portfolio" height="46"></a>
+<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"></a>
 <a href="https://vasu-bhensdadiya.vercel.app/resume"><img src="assets/btn-resume.svg" alt="Resume" height="46"></a>
 <a href="https://www.linkedin.com/in/vasu-bhensdadiya/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"></a>
 <a href="mailto:vasubhensdadia1@gmail.com"><img src="assets/btn-mail.svg" alt="Email" height="46"></a>
