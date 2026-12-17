@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/header.svg" alt="Vasu Bhensdadiya. One developer for phones, laptops and TVs. Frontend developer working in React Native, React and Next.js. Open to new projects." width="100%"></a>
+<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/hero.svg" alt="Vasu Bhensdadiya. One developer for phones, laptops and TVs. Frontend developer working in React Native, React and Next.js. Open to new projects." width="100%"></a>
 
 <a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"></a>
 <a href="https://vasu-bhensdadiya.vercel.app/resume"><img src="assets/btn-resume.svg" alt="Resume" height="46"></a>
