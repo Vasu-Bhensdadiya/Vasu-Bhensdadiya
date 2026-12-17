@@ -15,20 +15,17 @@ I'm a frontend developer. I build mobile, web and TV apps that look sharp, feel 
     <td width="33%" valign="top">
       <a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app"><img src="assets/nestbid-app.jpg" alt="Nestbid, a home loan app on two phones"></a>
       <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app">Nestbid</a></b>
-      <br>A home loan app where lenders make the offers. Lead contributor, iPhone and Android.
-      <br><sub>React Native, Expo, TypeScript</sub>
+      <br>Home loan app for iPhone and Android
     </td>
     <td width="33%" valign="top">
       <a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv"><img src="assets/touchline.jpg" alt="Touchline, a live sports app on a TV"></a>
       <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv">Touchline</a></b>
-      <br>Live sport on Roku, Fire TV, Apple TV and Android TV. Wrote nearly all of it.
-      <br><sub>React Native, Roku SceneGraph, HLS video</sub>
+      <br>Live sport on four kinds of TV
     </td>
     <td width="33%" valign="top">
       <a href="https://vasu-bhensdadiya.vercel.app/work/statside"><img src="assets/statside.jpg" alt="Statside, live sports stats on a laptop"></a>
       <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/statside">Statside</a></b>
-      <br>Live sports stats for dozens of team websites. Wrote nearly all of the new version.
-      <br><sub>React, TypeScript, Tailwind CSS</sub>
+      <br>Live stats for dozens of team websites
     </td>
   </tr>
 </table>
