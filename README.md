@@ -1,50 +1,20 @@
-<a href="https://vasu-bhensdadiya.vercel.app">
-  <img src="assets/banner.jpg" alt="Vasu Bhensdadiya: one developer for phones, laptops and TVs" width="100%">
-</a>
+<div align="center">
 
-## Hi, I'm Vasu
+<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/header.svg" alt="Vasu Bhensdadiya. One developer for phones, laptops and TVs. Frontend developer working in React Native, React and Next.js. Open to new projects." width="100%"></a>
 
-I'm a frontend developer. I build mobile, web and TV apps that look sharp, feel fast and are easy to use.
+<a href="https://vasu-bhensdadiya.vercel.app"><img src="assets/btn-site.svg" alt="Portfolio" height="46"></a>
+<a href="https://vasu-bhensdadiya.vercel.app/resume"><img src="assets/btn-resume.svg" alt="Resume" height="46"></a>
+<a href="https://www.linkedin.com/in/vasu-bhensdadiya/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"></a>
+<a href="mailto:vasubhensdadia1@gmail.com"><img src="assets/btn-mail.svg" alt="Email" height="46"></a>
 
-**[Portfolio](https://vasu-bhensdadiya.vercel.app)** &nbsp;|&nbsp; **[Resume](https://vasu-bhensdadiya.vercel.app/resume)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/vasu-bhensdadiya/)** &nbsp;|&nbsp; **[Email](mailto:vasubhensdadia1@gmail.com)**
+</div>
 
-### Selected work
+<br>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app"><img src="assets/nestbid-app.jpg" alt="Nestbid, a home loan app on two phones"></a>
-      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/nestbid-app">Nestbid</a></b>
-      <br>Home loan app for iPhone and Android
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv"><img src="assets/touchline.jpg" alt="Touchline, a live sports app on a TV"></a>
-      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/touchline-tv">Touchline</a></b>
-      <br>Live sport on four kinds of TV
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://vasu-bhensdadiya.vercel.app/work/statside"><img src="assets/statside.jpg" alt="Statside, live sports stats on a laptop"></a>
-      <br><b><a href="https://vasu-bhensdadiya.vercel.app/work/statside">Statside</a></b>
-      <br>Live stats for dozens of team websites
-    </td>
-  </tr>
-</table>
+<img src="assets/about.svg" alt="const vasu = { role: 'Frontend developer', builds: ['phone apps', 'web apps', 'TV apps'], worksIn: ['React Native', 'React', 'Next.js', 'TypeScript'], basedIn: 'India, UTC+5:30', openTo: ['new projects', 'remote roles'] }" width="100%">
 
-[See all 13 client projects](https://vasu-bhensdadiya.vercel.app/work). Client names are changed and screens are redrawn to keep their work private. Most of my client code lives in private repositories, so you won't find it here.
+<img src="assets/skills.svg" alt="What I work with. Phones and TVs: React Native, Expo, iOS, Android, Roku, Fire TV, Apple TV, Android TV. Web: TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, MUI, Three.js. State, data and tools: Zustand, Redux Toolkit, React Hook Form, Zod, Firebase, Supabase, Node.js, Socket.IO, Git, Figma, Postman." width="100%">
 
-### What I work with
+<img src="assets/platforms.svg" alt="Phone apps for iPhone and Android, web apps and dashboards, and TV apps for Roku, Fire TV, Apple TV and Android TV." width="100%">
 
-**Mobile and TV:** React Native, Expo, Roku SceneGraph, Fire TV, Apple TV, Android TV  
-**Web:** TypeScript, React, Next.js, Vite, Tailwind CSS, MUI  
-**Data and tools:** Zustand, Redux Toolkit, Firebase, Supabase, Node.js, Socket.IO, Playwright
-
-### In my own time
-
-- **Hisaab**: splits bills with friends and keeps every record on your own phone. Expo, React Native, SQLite.
-- **Pulse Dash**: an arcade game about jumping between orbits. Phaser, React, TypeScript.
-- **Spendbook**: turns Google Pay history and a bank statement into a clear picture of spending. Next.js, SQLite.
-- **This portfolio**: Next.js, React Three Fiber and Blender renders.
-
-### Let's talk
-
-Have an app in mind, or a role on your team? [Start a project](https://vasu-bhensdadiya.vercel.app/#contact) or write to [vasubhensdadia1@gmail.com](mailto:vasubhensdadia1@gmail.com).
+<a href="mailto:vasubhensdadia1@gmail.com"><img src="assets/footer.svg" alt="Let's build your app. Tell me what you need, and I'll tell you what I would build first. vasubhensdadia1@gmail.com" width="100%"></a>
